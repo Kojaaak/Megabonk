@@ -1,0 +1,27 @@
+{
+  "showVideosButton": true,
+  "videosButtonTitle": "Tutorial Videos",
+  "videos": [
+    {
+      "id": "1",
+      "title": "Megabonk Beginner Guide",
+      "description": "Learn the basics and start your journey",
+      "youtubeVideoId": "dQw4w9WgXcQ",
+      "thumbnailUrl": null
+    },
+    {
+      "id": "2",
+      "title": "Best Build Guide 2025",
+      "description": "Top meta builds explained",
+      "youtubeVideoId": "dQw4w9WgXcQ",
+      "thumbnailUrl": null
+    },
+    {
+      "id": "3",
+      "title": "Boss Fight Strategies",
+      "description": "Master all boss encounters",
+      "youtubeVideoId": "dQw4w9WgXcQ",
+      "thumbnailUrl": null
+    }
+  ]
+}
