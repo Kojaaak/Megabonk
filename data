@@ -1,5 +1,5 @@
 {
-  "showVideosButton": true,
+  "showVideosButton": false,
   "videosButtonTitle": "Tutorial Videos",
   "videos": [
     {
