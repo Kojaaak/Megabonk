@@ -1,26 +1,26 @@
 {
-  "showVideosButton": false,
+  "showVideosButton": true,
   "videosButtonTitle": "Tutorial Videos",
   "videos": [
     {
       "id": "1",
-      "title": "Megabonk Beginner Guide",
-      "description": "Learn the basics and start your journey",
-      "youtubeVideoId": "dQw4w9WgXcQ",
+      "title": "Megabonk World Record Kill Guide",
+      "description": "Megabonk World Record Kill Guide",
+      "youtubeVideoId": "V_HWCzImG5w",
       "thumbnailUrl": null
     },
     {
       "id": "2",
-      "title": "Best Build Guide 2025",
-      "description": "Top meta builds explained",
-      "youtubeVideoId": "dQw4w9WgXcQ",
+      "title": "Megabonk: Tips And Survivor's Guide",
+      "description": "Megabonk: Tips And Survivor's Guide",
+      "youtubeVideoId": "n7yoqpuEfCw",
       "thumbnailUrl": null
     },
     {
       "id": "3",
-      "title": "Boss Fight Strategies",
-      "description": "Master all boss encounters",
-      "youtubeVideoId": "dQw4w9WgXcQ",
+      "title": "Speedrunner+ Achievement",
+      "description": "Speedrunner+ Achievement",
+      "youtubeVideoId": "MRva85TkYCA",
       "thumbnailUrl": null
     }
   ]
